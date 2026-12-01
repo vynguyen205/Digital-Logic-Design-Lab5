@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="basilmania" Host="basil" Pid="17635" HostCore="8" HostMemory="32474080">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="basilmania" Host="basil" Pid="19019" HostCore="8" HostMemory="32474080">
+    </Process>
+</ProcessHandle>
